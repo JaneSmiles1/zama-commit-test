@@ -8,3 +8,4 @@ of course
 rainbow
 orange
 landmine
+pineapples

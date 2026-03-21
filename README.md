@@ -11,3 +11,4 @@ landmine
 pineapples
 happy
 control
+shift

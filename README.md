@@ -10,3 +10,4 @@ orange
 landmine
 pineapples
 happy
+control
